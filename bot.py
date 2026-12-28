@@ -9,7 +9,7 @@ from aiogram.types import (
 )
 import os
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-CHANNEL_ID = os.getenv("CHANNEL_ID)  # или -100xxxxxxxxxx
+CHANNEL_ID = os.getenv("CHANNEL_ID")  # или -100xxxxxxxxxx
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
