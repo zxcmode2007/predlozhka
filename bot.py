@@ -8,8 +8,8 @@ from aiogram.types import (
     InlineKeyboardMarkup, InlineKeyboardButton
 )
 import os
-BOT_TOKEN = os.getenv("9006204771:AAEhA_9ztB4KmS1Ujilmwc4LVXfnJhHgiwA")
-CHANNEL_ID = os.getenv("@dj16092027")  # или -100xxxxxxxxxx
+BOT_TOKEN = os.getenv('9006204771:AAEhA_9ztB4KmS1Ujilmwc4LVXfnJhHgiwA')
+CHANNEL_ID = os.getenv('@dj16092027')  # или -100xxxxxxxxxx
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
